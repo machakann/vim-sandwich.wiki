@@ -7,7 +7,7 @@ runtime macros/sandwich/keymap/surround.vim
 `ys`, `yss`, `yS`, `ds`, `cs` in normal mode and `S` in visual mode are available.  Not in vim-surround, but `dss` and `css` are also available, these are similar as `ds` and `cs` but determine deleted/replaced texts automatically. See the file directly for detail.
 
 # Textobjects
-Additionally, vim-sandwich provide several textobjects. They would also be helpful, give it a try!
+Additionally, vim-sandwich provides several textobjects. They would also be helpful, give it a try!
 
 
 ### Textobjects to select a text surrounded by braket or same characters user input.
