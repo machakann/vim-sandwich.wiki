@@ -23,13 +23,13 @@ omap as <Plug>(textobj-sandwich-query-a)
 {[(a_surrounded_text)]}
   |<----- as( ----->|
 
-   |<---- is[ ---->|
-({[a_surrounded_text]})
-  |<----- as[ ----->|
+  |<----- is[ ----->|
+{[(a_surrounded_text)]}
+ |<------ as[ ------>|
 
-   |<---- is{ ---->|
-[({a_surrounded_text})]
-  |<----- as{ ----->|
+ |<------ is{ ------>|
+{[(a_surrounded_text)]}
+|<------- as{ ------->|
 
      |<  is_ >|
 [({a_surrounded_text})]
