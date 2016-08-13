@@ -35,18 +35,18 @@ It realizes to define *"i"*nstant surroundings. **saiwi** ask user for inputting
 
 ## HTML style tags
 - t
-- <
+- T
 
-The inputs **t** and **<** support to edit HTML style tags. **saiwt** ask user to input a name of element, then a textobject would be surrounded by the tag. **saiw<** works as same.
+The inputs **t** and **T** support to edit HTML style tags. **saiwt** ask user to input a name of element, then a textobject would be surrounded by the tag. **saiwT** works as same.
 
 ```
 word      -- saiwtp<CR> -->   <p>word</p>
 ```
 
-**sdt** deletes the nearest tag surroundings. **sd<** works as same.
+**sdt** deletes the nearest tag surroundings. **sdT** works as same.
 
 ```
 <p>word</p>  -- saiwtp<CR> -->      word
 ```
 
-**t** and **<** works differently only when replacing surroundings. **srtt** replaces only the name of element, does not touch attributes. **sr<<** replaces the whole body of tags.
+**t** and **T** works differently only when replacing surroundings. **srtt** replaces only the name of element, does not touch attributes. **srTT** replaces the whole body of tags.
