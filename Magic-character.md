@@ -1,24 +1,24 @@
 # Magic character
 
-Sandwich.vim requests user to input keys for determination of *addtion*/*deletion*. Usually it is something like *(* for *()* pair or *"* for *""* pair, but there is several functional inputs for cumbersome editings. It might be helpful for your work, give it a try!
+Sandwich.vim requests user to input keys for determination of *addtion*/*deletion*. Usually it is something like **(** for **()** pair or **"** for **""** pair, but there is several functional inputs for cumbersome editings. It might be helpful for your work, give it a try!
 
 ## Function surroundings
 - f
 - F
 
-Press *saiwf* to surround a word by function. After inputting *f* key, user would be requested to input function name and press *\<CR\>*, then the target textobject would be surrounded by parenthesis with the function name.
+Press **saiwf** to surround a word by function. After inputting **f** key, user would be requested to input function name and press **\<CR\>**, then the target textobject would be surrounded by parenthesis with the function name.
 
 ```
 arg      -- saiwffunc<CR> -->     func(arg)
 ```
 
-The key sequence *sdf*, conversely, deletes function surrounding.
+The key sequence **sdf**, conversely, deletes function surrounding.
 
 ```
 func(arg)       -- sdf -->             arg
 ```
 
-In case of nested functions, *sdf* deletes the function under the cursor while *sdF* deletes the function surrounding.
+In case of nested functions, **sdf** deletes the function under the cursor while **sdF** deletes the function surrounding.
 
 ```
 cursor is on 'func2':
@@ -31,22 +31,22 @@ func1(func2(arg))  -- sdf -->   func1(arg)
 ## Instant surroundings
 - i
 
-It realizes to define *"i"*nstant surroundings. *saiwi* ask user for inputting former and latter surroundings. For example, `saiwifoo<CR>bar<CR>` makes a word surrounded by `foo` and `bar`.  On the other hand *sdi* deletes arbitrary surroundings. For example, `sdifoo<CR>bar<CR>` makes `foowordbar` to `word`. This is useful when a lot of targets are there because the action could be repeated by [dot command](http://vimdoc.sourceforge.net/htmldoc/repeat.html#single-repeat).
+It realizes to define *"i"*nstant surroundings. **saiwi** ask user for inputting former and latter surroundings. For example, `saiwifoo<CR>bar<CR>` makes a word surrounded by `foo` and `bar`.  On the other hand **sdi** deletes arbitrary surroundings. For example, `sdifoo<CR>bar<CR>` makes `foowordbar` to `word`. This is useful when a lot of targets are there because the action could be repeated by [dot command](http://vimdoc.sourceforge.net/htmldoc/repeat.html#single-repeat).
 
 ## HTML style tags
 - t
 - <
 
-The inputs *t* and *<* support to edit HTML style tags. *saiwt* ask user to input a name of element, then a textobject would be surrounded by the tag. *saiw<* works as same.
+The inputs **t** and **<** support to edit HTML style tags. **saiwt** ask user to input a name of element, then a textobject would be surrounded by the tag. **saiw<** works as same.
 
 ```
 word      -- saiwtp<CR> -->   <p>word</p>
 ```
 
-*sdt* deletes the nearest tag surroundings. *sd<* works as same.
+**sdt** deletes the nearest tag surroundings. **sd<** works as same.
 
 ```
 <p>word</p>  -- saiwtp<CR> -->      word
 ```
 
-*t* and *<* works differently only when replacing surroundings. *srtt* replaces only the name of element, does not touch attributes. *sr<<* replaces the whole body of tags.
+**t** and **<** works differently only when replacing surroundings. **srtt** replaces only the name of element, does not touch attributes. **sr<<** replaces the whole body of tags.
