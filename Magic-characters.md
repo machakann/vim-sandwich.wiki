@@ -6,7 +6,7 @@ Sandwich.vim requests user to input keys for determination of *addtion*/*deletio
 - f
 - F
 
-Press **saiwf** to surround a word by function. After inputting **f** key, user would be requested to input function name and press **\<CR\>**, then the target textobject would be surrounded by parenthesis with the function name.
+Press **saiwf** to surround a word by function. After inputting **f** key, user would be requested to input function name and press **\<CR\>**, then the target textobject would be surrounded by parenthesis with the function name. <Tab> key completes function names from the current buffer in input.
 
 ```
 arg      -- saiwffunc<CR> -->     func(arg)
@@ -32,7 +32,7 @@ func1(func2(arg))  -- sdf -->   func1(arg)
 - i
 - I
 
-It realizes to define *"i"*nstant surroundings. **saiwi** ask user for inputting former and latter surroundings. For example, `saiwifoo<CR>bar<CR>` makes a word surrounded by `foo` and `bar`.  On the other hand **sdi** deletes arbitrary surroundings. For example, `sdifoo<CR>bar<CR>` makes `foowordbar` to `word`, the inputs would be interpreted as regular expressions.  This is useful when a lot of targets are there because the action could be repeated by [dot command](http://vimdoc.sourceforge.net/htmldoc/repeat.html#single-repeat).
+It realizes to define *"i"*nstant surroundings. **saiwi** ask user for inputting former and latter surroundings. For example, `saiwifoo<CR>bar<CR>` makes a word surrounded by `foo` and `bar`. <Tab> key completes words from the current buffer, just simply. On the other hand **sdi** deletes arbitrary surroundings. For example, `sdifoo<CR>bar<CR>` makes `foowordbar` to `word`, the inputs would be interpreted as regular expressions.  This is useful when a lot of targets are there because the action could be repeated by [dot command](http://vimdoc.sourceforge.net/htmldoc/repeat.html#single-repeat).
 
 ## HTML style tags
 - t
