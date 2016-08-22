@@ -1,6 +1,6 @@
 # Magic characters
 
-Sandwich.vim requests user to input keys for determination of *addtion*/*deletion*. Usually it is something like **(** for **()** pair or **"** for **""** pair, but there is several functional inputs for cumbersome editings. It might be helpful for your work, give it a try!
+Sandwich.vim requests user to input keys for determination of *addtion*/*deletion*. Usually it is something like **(** for **()** pair or **"** for **""** pair, but there are several functional inputs for cumbersome editings. It might be helpful for your work, give it a try!
 
 ## Function surroundings
 - f
