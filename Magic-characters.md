@@ -51,3 +51,13 @@ word      -- saiwtp<CR> -->   <p>word</p>
 ```
 
 **t** and **T** works differently only when replacing surroundings. **srtt** replaces only the name of element, does not touch attributes. **srTT** replaces the whole body of tags.
+
+### Emmet-like abbreviation
+If the input is matched to [Emmet](http://emmet.io/) abbreviation syntaxes, it could be expanded. The following attribute operator syntaxes are now supported.
+
+ - id : `div#id1` to `<div id="id1"></div>`
+ - class : `div.class1` to `<div class="class1"></div>`
+ - custom attributes : `div[attr=value]` to `<div attr="value"></div>`
+
+![Emmet-like abbreviation demo](images/sandwich_magicchar_t.gif)
+
