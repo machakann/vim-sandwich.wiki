@@ -71,3 +71,5 @@ omap am <Plug>(textobj-sandwich-literal-query-a)
 {[(a_surrounded_text)]}
     |<-  am_ ->|
 ```
+
+See also [Braket with spaces](Braket-with-spaces).
