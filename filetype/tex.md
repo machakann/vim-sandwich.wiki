@@ -1,3 +1,6 @@
+Filetype/tex
+=============
+
 If you want to disable these recipes, set `g:sandwich_no_tex_ftplugin` (or `g:sandwich_no_plaintex_ftplugin` in case the filetype is `plaintex`) as true in your vimrc.
 
 ```vim
