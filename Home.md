@@ -3,4 +3,4 @@
 - [Magic characters](Magic-characters)
 - [Braket with spaces](Braket-with-spaces)
 - Filetype specific recipes
-    * [plaintex, tex](filetype/filetype-tex)
+    * [plaintex, tex](Filetype-tex)
