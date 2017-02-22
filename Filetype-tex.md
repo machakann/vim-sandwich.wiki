@@ -6,18 +6,20 @@ let g:sandwich_no_tex_ftplugin = 1
 
 ---
 
-|   Surroundings   |        Input         |
-|------------------|----------------------|
-|   `` ` `` `'`    | `u'`, `l'`, `` l` `` |
-|     `“` `”`      | `u"`                 |
-|     `„` `“`      | `U"`, `ug`, `u,`     |
-|     `«` `»`      | `u<`, `uf`           |
-|  ``` `` ``` `''` | `l"`                 |
-|  `` "` `` `"'`   | `L"`                 |
-|  `,,` ``` `` ``` | `l,`                 |
-|    `<<` `>>`     | `l<`                 |
-|    `\{` `\}`     | `\{`                 |
-|    `\[` `\]`     | `\[`                 |
+|   Surroundings            |        Input             |
+|---------------------------|--------------------------|
+|   `` ` `` `'`             | `u'`, `l'`, `` l` ``     |
+|     `“` `”`               | `u"`                     |
+|     `„` `“`               | `U"`, `ug`, `u,`         |
+|     `«` `»`               | `u<`, `uf`               |
+|  ``` `` ``` `''`          | `l"`                     |
+|  `` "` `` `"'`            | `L"`                     |
+|  `,,` ``` `` ```          | `l,`                     |
+|    `<<` `>>`              | `l<`                     |
+|    `\{` `\}`              | `\{`                     |
+|    `\[` `\]`              | `\[`                     |
+| `\begingroup` `\endgroup` | `gr`, `\gr`              |
+| `\toprule` `\bottomrule`  | `tr`, `br`, `\tr`, `\br` |
 
 ---
 
@@ -35,13 +37,6 @@ let g:sandwich_no_tex_ftplugin = 1
 | `\big\langle ` `\big\rangle`    | `M<`  |
 
 The surroundings its input starting from **'m'** or **'M'** could be removed/replaced by a input `ma`, for example press `sdma`.
-
----
-
-|          Surroundings     |          Input           |
-|---------------------------|--------------------------|
-| `\begingroup` `\endgroup` | `gr`, `\gr`              |
-| `\toprule` `\bottomrule`  | `tr`, `br`, `\tr`, `\br` |
 
 ---
 
