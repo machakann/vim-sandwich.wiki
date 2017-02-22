@@ -28,20 +28,20 @@ let g:sandwich_no_tex_ftplugin = 1
 | `\left|` `\right|`              | `m|`  |
 | `\left\{` `\right\}`            | `m{`  |
 | `\left\langle ` `\right\rangle` | `m<`  |
+| `\big(` `\big)`                 | `M(`  |
+| `\big[` `\big]`                 | `M[`  |
+| `\big|` `\big|`                 | `M|`  |
+| `\big\{` `\big\}`               | `M{`  |
+| `\big\langle ` `\big\rangle`    | `M<`  |
 
-The surroundings its input starting from **'m'** could be removed/replaced by a input `ma`, for example press `sdma`.
+The surroundings its input starting from **'m'** or **'M'** could be removed/replaced by a input `ma`, for example press `sdma`.
 
 ---
 
-|          Surroundings                 |          Input           |
-|---------------------------------------|--------------------------|
-| `\bigleft(` `\bigright)`              | `M(`                     |
-| `\bigleft[` `\bigright]`              | `M[`                     |
-| `\bigleft|` `\bigright|`              | `M|`                     |
-| `\bigleft\{` `\bigright\}`            | `M{`                     |
-| `\bigleft\langle ` `\bigright\rangle` | `M<`                     |
-| `\begingroup` `\endgroup`             | `gr`, `\gr`              |
-| `\toprule` `\bottomrule`              | `tr`, `br`, `\tr`, `\br` |
+|          Surroundings     |          Input           |
+|---------------------------|--------------------------|
+| `\begingroup` `\endgroup` | `gr`, `\gr`              |
+| `\toprule` `\bottomrule`  | `tr`, `br`, `\tr`, `\br` |
 
 ---
 
