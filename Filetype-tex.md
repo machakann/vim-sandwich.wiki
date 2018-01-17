@@ -27,12 +27,12 @@ let g:sandwich_no_tex_ftplugin = 1
 |---------------------------------|-------|
 | `\left(` `\right)`              | `m(`  |
 | `\left[` `\right]`              | `m[`  |
-| `\left|` `\right|`              | `m|`  |
+| `\left\|` `\right\|`            | `m\|` |
 | `\left\{` `\right\}`            | `m{`  |
 | `\left\langle ` `\right\rangle` | `m<`  |
 | `\big(` `\big)`                 | `M(`  |
 | `\big[` `\big]`                 | `M[`  |
-| `\big|` `\big|`                 | `M|`  |
+| `\big\|` `\big\|`               | `M\|` |
 | `\big\{` `\big\}`               | `M{`  |
 | `\big\langle ` `\big\rangle`    | `M<`  |
 
