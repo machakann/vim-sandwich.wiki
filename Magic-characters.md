@@ -28,7 +28,7 @@ func1(func2(arg))  -- sdf -->   func1(arg)
 
 ![Function surroundings demo](images/sandwich_magicchar_f.gif)
 
-Instead of the default one, the following recipe also is also useful to surround by a function. It starts insert mode after surrounding by parentheses, thus it can use the power of insert mode completion, while there is a drawback it doesn't work well with `.` command repeating.
+Instead of the default one, the following recipe is also useful to surround by a function. It starts insert mode after surrounding by parentheses, thus it can use the power of insert mode completion, while there is a drawback it doesn't work well with `.` command repeating.
 
 ```vim
 let g:sandwich#recipes = deepcopy(g:sandwich#default_recipes)
