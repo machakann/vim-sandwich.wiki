@@ -1,6 +1,17 @@
 # Magic characters
 
-Sandwich.vim requests user to input keys for determination of *addtion*/*deletion*. Usually it is something like **(** for **()** pair or **"** for **""** pair, but there are several functional inputs for cumbersome editings. It might be helpful for your work, give it a try!
+Additions (`sa`) or Deletions (`sd`) usually require `(` for a `()` pair, or `"` for a `""` pair.
+
+Sandwich.vim includes several functional inputs (the `(` and `"` in the last example) to assist cumbersome editing:
+
+| Input     | Name                  | Examples                        |
+| --------- | --------------------- | ------------------------------- |
+| `f` / `F` | Function surroundings | `arg`  -> `func(arg)`           |
+| `i` / `I` | Instant surroundings  | `text` -> `[before]text[after]` |
+| `t` / `T` | HTML style tags       | `text` -> `<p>text</p>`         |
+
+
+It might be helpful for your work, give it a try! 
 
 ## Function surroundings
 - f
