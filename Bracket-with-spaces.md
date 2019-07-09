@@ -1,5 +1,3 @@
-# Bracket with spaces
-
 [vim-surround](https://github.com/tpope/vim-surround) adds spaces inside bracket with `(` `[` `{` inputs, while vim-sandwich does not. If you like the behavior, add following recipes.
 
 ```vim
