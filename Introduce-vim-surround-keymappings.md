@@ -94,4 +94,4 @@ omap am <Plug>(textobj-sandwich-literal-query-a)
     |<-  am_ ->|
 ```
 
-See also [Braket with spaces](Braket-with-spaces).
+See also [Bracket with spaces](Bracket-with-spaces).
