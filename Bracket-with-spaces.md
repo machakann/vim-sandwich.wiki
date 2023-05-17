@@ -29,4 +29,23 @@ let g:sandwich#recipes += [
       \   {'buns': ['(\s*', '\s*)'],   'nesting': 1, 'regex': 1, 'match_syntax': 1, 'kind': ['delete', 'replace', 'textobj'], 'action': ['delete'], 'input': ['(']},
       \ ]
 ```
+Using packer in lua: (from @smjonas in [Issue #115](https://github.com/machakann/vim-sandwich/issues/115))
+```lua
+use {
+      'machakann/vim-sandwich',
+      config = function()
+        -- Use vim surround-like keybindings
+        vim.cmd('runtime macros/sandwich/keymap/surround.vim')
+        -- '{' will insert space, '}' will not
+        vim.g['sandwich#recipes'] = vim.list_extend(vim.g['sandwich#recipes'], {
+          { buns = { '{ ', ' }' }, nesting = 1, match_syntax = 1, kind = { 'add', 'replace' }, action = { 'add' }, input = { '{' } },
+          { buns = { '[ ', ' ]' }, nesting = 1, match_syntax = 1, kind = { 'add', 'replace' }, action = { 'add' }, input = { '[' } },
+          { buns = { '( ', ' )' }, nesting = 1, match_syntax = 1, kind = { 'add', 'replace' }, action = { 'add' }, input = { '(' } },
+          { buns = { '{\\s*', '\\s*}' },     nesting = 1, regex = 1, match_syntax = 1, kind = { 'delete', 'replace', 'textobj' }, action = { 'delete' }, input = { '{' } },
+          { buns = { '\\[\\s*', '\\s*\\]' }, nesting = 1, regex = 1, match_syntax = 1, kind = { 'delete', 'replace', 'textobj' }, action = { 'delete' }, input = { '[' } },
+          { buns = { '(\\s*', '\\s*)' },     nesting = 1, regex = 1, match_syntax = 1, kind = { 'delete', 'replace', 'textobj' }, action = { 'delete' }, input = { '(' } }
+        })
+      end
+    }
+```
 See also [Introduce vim-surround keymappings](Introduce-vim-surround-keymappings).
