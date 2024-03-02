@@ -8,14 +8,14 @@ runtime macros/sandwich/keymap/surround.vim
 
 ---
 
-**NOTE** that the vim-sandwich plugin should be in `'runtimepath'` option when the `:runtime` command is executed. If you are using a plugin manager, like [Vundle](https://github.com/VundleVim/Vundle.vim), [plug](https://github.com/junegunn/vim-plug) or [neobundle](https://github.com/Shougo/neobundle.vim), the `:execute` command should be placed after `vundle#end()`/`plug#end()`/`neobundle#end()` in your vimrc.
+**NOTE** that the vim-sandwich plugin should be in `'runtimepath'` option when the `:runtime` command is executed. If you are using a plugin manager, like [plug](https://github.com/junegunn/vim-plug), the `:execute` command should be placed after `plug#end()` in your vimrc.
 
 ```vim
-vundle#begin()
+plug#begin()
 ~~~
-Plugin 'machakann/vim-sandwich'
+Plug 'machakann/vim-sandwich'
 ~~~
-vundle#end()
+plug#end()
 runtime macros/sandwich/keymap/surround.vim
 ```
 
